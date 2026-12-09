@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,6 +15,7 @@
       --accent: #f59e0b;
       --border: #334155;
     }
+
     @media (prefers-color-scheme: light) {
       :root {
         --bg: #f8fafc;
@@ -24,6 +26,7 @@
         --border: #e2e8f0;
       }
     }
+
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -32,6 +35,7 @@
       line-height: 1.6;
       padding: 24px 16px;
     }
+
     main {
       max-width: 780px;
       margin: 0 auto;
@@ -40,29 +44,36 @@
       border-radius: 14px;
       padding: 28px 24px;
     }
+
     h1 {
       margin-top: 0;
       color: var(--accent);
       font-size: 1.75rem;
     }
+
     h2 {
       margin-top: 1.6rem;
       font-size: 1.15rem;
       border-bottom: 1px solid var(--border);
       padding-bottom: 4px;
     }
-    p, li {
+
+    p,
+    li {
       font-size: 0.96rem;
     }
+
     .muted {
       color: var(--muted);
       font-size: 0.9rem;
     }
+
     .divider {
       margin: 2.4rem 0;
       border: none;
       border-top: 2px dashed var(--border);
     }
+
     code {
       background: rgba(148, 163, 184, 0.16);
       padding: 2px 6px;
@@ -70,6 +81,7 @@
     }
   </style>
 </head>
+
 <body>
   <main>
     <h1>NumBee – Datenschutzerklärung</h1>
@@ -78,14 +90,15 @@
     <h2>1. Verantwortlicher</h2>
     <p>
       Verantwortlich für die Datenverarbeitung im Rahmen der App <strong>NumBee</strong>:<br />
-      <strong>[Dein Vor- und Nachname]</strong><br />
-      E-Mail: <a href="mailto:[deine-email@beispiel.de]">[deine-email@beispiel.de]</a>
+      <strong>David Kolöchter</strong><br />
+      E-Mail: <a href="mailto:numbee.support@gmail.com">numbee.support@gmail.com</a>
     </p>
 
     <h2>2. Grundsatz: Datensparsamkeit</h2>
     <p>
       NumBee kann vollständig offline und ohne Registrierung gespielt werden. Die App enthält
-      <strong>keine Werbung</strong>, <strong>keine Werbe-IDs</strong> und <strong>kein Tracking</strong> durch Analyse-Dienste.
+      <strong>keine Werbung</strong>, <strong>keine Werbe-IDs</strong> und <strong>kein Tracking</strong> durch
+      Analyse-Dienste.
     </p>
 
     <h2>3. Lokal gespeicherte Daten &amp; Teilen / Export</h2>
@@ -111,17 +124,19 @@
       <li>optional gewähltes Avatar-Icon und Avatar-Farbe,</li>
       <li>optional angegebene Stadt und Land,</li>
       <li>erspielte Punktzahlen (Highscores), Spielmodus und Zeitstempel,</li>
-      <li>sofern du einen Wiederherstellungs-Code zur Geräte-Synchronisation erstellst: der kryptografische Hash-Wert (SHA-256) dieses Codes.</li>
+      <li>sofern du einen Wiederherstellungs-Code zur Geräte-Synchronisation erstellst: der kryptografische Hash-Wert
+        (SHA-256) dieses Codes.</li>
     </ul>
     <p>
       Eine E-Mail-Adresse, Telefonnummer oder ein Passwort wird nicht erhoben. Der Spielername, das optionale Icon sowie
-      die optionale Ortsangabe und die Highscores sind in der öffentlichen Bestenliste der App für andere Spieler sichtbar.
+      die optionale Ortsangabe und die Highscores sind in der öffentlichen Bestenliste der App für andere Spieler
+      sichtbar.
     </p>
     <p>
       Rechtsgrundlage für die Verarbeitung bei aktiver Nutzung der Online-Bestenliste ist deine Einwilligung bzw. die
       Bereitstellung der von dir gewählten Online-Funktion (Art. 6 Abs. 1 lit. a bzw. lit. b DSGVO). Bei jeder
       Verbindung zu Supabase fallen technisch bedingt kurzzeitig Verbindungsdaten (insbesondere deine IP-Adresse in
-      Server-Logs) an. Server-Standort des Supabase-Projekts: [Supabase-Region, z. B. EU].
+      Server-Logs) an. Server-Standort des Supabase-Projekts: EU (London / eu-west-2).
     </p>
 
     <h2>5. Kinder &amp; Altersgrenze</h2>
@@ -132,11 +147,16 @@
 
     <h2>6. Speicherdauer &amp; Löschung</h2>
     <p>
-      Du kannst dein Gerät jederzeit in den Profileinstellungen der App vom Online-Profil trennen oder die lokalen
-      App-Daten über die Systemeinstellungen deines Geräts löschen. Zur vollständigen Löschung deines Online-Profils
-      und aller zugehörigen Highscores auf dem Server sende bitte eine E-Mail an
-      <a href="mailto:[deine-email@beispiel.de]">[deine-email@beispiel.de]</a> (idealerweise unter Angabe deines
-      Spielernamens oder Wiederherstellungs-Codes zur Zuordnung).
+      Du kannst dein Gerät jederzeit im Profildialog der App vom Online-Profil trennen oder über die Funktion
+      <strong>„Online-Daten löschen“</strong> dein Online-Profil, alle übermittelten Highscores sowie deinen
+      Wiederherstellungs-Code direkt und unwiderruflich aus der Datenbank löschen (deine lokalen Spielstatistiken
+      auf dem Gerät bleiben dabei erhalten). Lokale App-Daten kannst du zusätzlich über die Systemeinstellungen
+      deines Geräts löschen.
+    </p>
+    <p>
+      Solltest du keinen Zugriff mehr auf dein Gerät haben, kannst du die Löschung deines Online-Profils auch per
+      E-Mail an <a href="mailto:numbee.support@gmail.com">numbee.support@gmail.com</a> anfragen (idealerweise unter
+      Angabe deines Spielernamens oder Wiederherstellungs-Codes zur Zuordnung).
     </p>
 
     <h2>7. Deine Rechte</h2>
@@ -153,14 +173,15 @@
     <h2>1. Controller / Contact</h2>
     <p>
       Responsible for data processing in <strong>NumBee</strong>:<br />
-      <strong>[Your Full Name]</strong><br />
-      Email: <a href="mailto:[deine-email@beispiel.de]">[deine-email@beispiel.de]</a>
+      <strong>David Kolöchter</strong><br />
+      Email: <a href="mailto:numbee.support@gmail.com">numbee.support@gmail.com</a>
     </p>
 
     <h2>2. Overview</h2>
     <p>
       NumBee can be played completely offline without creating an account. The app contains
-      <strong>no advertisements</strong>, <strong>no ad identifiers</strong>, and <strong>no third-party analytics tracking</strong>.
+      <strong>no advertisements</strong>, <strong>no ad identifiers</strong>, and <strong>no third-party analytics
+        tracking</strong>.
     </p>
 
     <h2>3. Data Stored Locally &amp; Sharing / Export</h2>
@@ -194,7 +215,7 @@
       The legal basis for processing when you actively use the online leaderboard is your consent and the provision of
       the requested online feature (Art. 6(1)(a) and (b) GDPR). Whenever the app connects to Supabase, technical
       connection data (such as your IP address in server logs) is processed briefly as required for network transport.
-      Supabase project server region: [Supabase Region, e.g. EU].
+      Supabase project server region: EU (London / eu-west-2).
     </p>
 
     <h2>5. Children's Privacy</h2>
@@ -205,9 +226,15 @@
 
     <h2>6. Data Retention &amp; Deletion</h2>
     <p>
-      You can disconnect your device from your online profile at any time inside the app's profile dialog, or clear
-      local data via your device settings. To request complete deletion of your online profile and associated scores
-      from the server, please contact <a href="mailto:[deine-email@beispiel.de]">[deine-email@beispiel.de]</a>.
+      You can disconnect your device from your online profile at any time inside the app's profile dialog, or use the
+      <strong>"Delete online data"</strong> option to permanently delete your online profile, all submitted high scores,
+      and your recovery code directly from the database (your local game statistics on the device will be kept). You
+      can also clear local app data via your device settings.
+    </p>
+    <p>
+      If you no longer have access to your device, you may also request deletion of your online profile by contacting
+      <a href="mailto:numbee.support@gmail.com">numbee.support@gmail.com</a> (ideally providing your display name
+      or recovery code for identification).
     </p>
 
     <h2>7. Your Rights</h2>
@@ -217,4 +244,5 @@
     </p>
   </main>
 </body>
+
 </html>
